@@ -1137,8 +1137,8 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 580,
-        "y": 140,
+        "x": 600,
+        "y": 200,
         "wires": []
     },
     {
