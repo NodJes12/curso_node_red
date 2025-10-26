@@ -1,0 +1,5195 @@
+[
+    {
+        "id": "83e182cc34b71e81",
+        "type": "tab",
+        "label": "A",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b8f6a935265222bb",
+        "type": "tab",
+        "label": "B",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c8378794ad5ab621",
+        "type": "tab",
+        "label": "C",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4876e3d9c5eefca4",
+        "type": "tab",
+        "label": "Variables_tipos",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1e6745412845e6ed",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1953559f631c0aa4",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c06be2500b8b229d",
+        "type": "tab",
+        "label": "Potencia maxima",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ced9e6a9a21f0a57",
+        "type": "tab",
+        "label": "corriente promedio",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "8fb6424e9abc0f82",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "2ed96c4b9f97345d",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "a1bd6fdab3ee7ecb",
+        "type": "tab",
+        "label": "EGRESO DIA",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d0b958fb4813838e",
+        "type": "subflow",
+        "name": "obtener fecha",
+        "info": "",
+        "category": "",
+        "in": [
+            {
+                "x": 120,
+                "y": 80,
+                "wires": [
+                    {
+                        "id": "eb2fdb9b4291c403"
+                    }
+                ]
+            }
+        ],
+        "out": [
+            {
+                "x": 620,
+                "y": 80,
+                "wires": [
+                    {
+                        "id": "fe34672ecf587828",
+                        "port": 0
+                    }
+                ]
+            }
+        ],
+        "env": [],
+        "meta": {},
+        "color": "#DDAA99"
+    },
+    {
+        "id": "d15bcc5f36b3eb38",
+        "type": "subflow",
+        "name": "obtener dato real modbus",
+        "info": "",
+        "category": "",
+        "in": [
+            {
+                "x": 80,
+                "y": 100,
+                "wires": [
+                    {
+                        "id": "ebf4d9f6bfdfc451"
+                    }
+                ]
+            }
+        ],
+        "out": [
+            {
+                "x": 700,
+                "y": 100,
+                "wires": [
+                    {
+                        "id": "806dfbae0e7afca4",
+                        "port": 0
+                    }
+                ]
+            }
+        ],
+        "env": [
+            {
+                "name": "Address",
+                "type": "num",
+                "value": ""
+            },
+            {
+                "name": "Quantity",
+                "type": "num",
+                "value": ""
+            }
+        ],
+        "meta": {},
+        "color": "#DDAA99"
+    },
+    {
+        "id": "a1abea4b2002c0dd",
+        "type": "subflow",
+        "name": "Readcsv_valor max",
+        "info": "",
+        "category": "",
+        "in": [
+            {
+                "x": 80,
+                "y": 100,
+                "wires": [
+                    {
+                        "id": "354b255790d5b0cc"
+                    }
+                ]
+            }
+        ],
+        "out": [
+            {
+                "x": 620,
+                "y": 140,
+                "wires": [
+                    {
+                        "id": "c3c61409c528d07c",
+                        "port": 0
+                    }
+                ]
+            }
+        ],
+        "env": [
+            {
+                "name": "FileNamePath",
+                "type": "env",
+                "value": ""
+            },
+            {
+                "name": "Columna",
+                "type": "str",
+                "value": ""
+            }
+        ],
+        "meta": {},
+        "color": "#DDAA99"
+    },
+    {
+        "id": "75095ea197deac9b",
+        "type": "ui-spacer",
+        "group": "",
+        "name": "spacer",
+        "order": 2,
+        "width": 8,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "751079ddabddda60",
+        "type": "ui-spacer",
+        "group": "",
+        "name": "spacer",
+        "order": 1,
+        "width": 4,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "e7977c202a1dde97",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": true
+    },
+    {
+        "id": "373400230c6150ae",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "83d4c4073fea0b29",
+        "type": "ui-page",
+        "name": "Pagina Principal",
+        "ui": "e7977c202a1dde97",
+        "path": "/mainpage",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "373400230c6150ae",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "0e86ade251762c24",
+        "type": "s7 endpoint",
+        "d": true,
+        "transport": "iso-on-tcp",
+        "address": "192.168.0.15",
+        "port": "102",
+        "rack": "0",
+        "slot": "1",
+        "localtsaphi": "01",
+        "localtsaplo": "00",
+        "remotetsaphi": "01",
+        "remotetsaplo": "00",
+        "connmode": "rack-slot",
+        "adapter": "",
+        "busaddr": 2,
+        "cycletime": 1000,
+        "timeout": 2000,
+        "name": "plc_1",
+        "vartable": [
+            {
+                "addr": "I0.0",
+                "name": "entrada1"
+            },
+            {
+                "addr": "I0.1",
+                "name": "entrada2"
+            },
+            {
+                "addr": "Q0.1",
+                "name": "salida1"
+            },
+            {
+                "addr": "IW64",
+                "name": "An1"
+            },
+            {
+                "addr": "DB4,X0.1",
+                "name": "PRUEBA"
+            }
+        ]
+    },
+    {
+        "id": "88a2b5d0c8319646",
+        "type": "modbus-client",
+        "name": "modbus_slave",
+        "clienttype": "tcp",
+        "bufferCommands": true,
+        "stateLogEnabled": false,
+        "queueLogEnabled": false,
+        "failureLogEnabled": true,
+        "tcpHost": "127.0.0.1",
+        "tcpPort": 502,
+        "tcpType": "DEFAULT",
+        "serialPort": "/dev/ttyUSB",
+        "serialType": "RTU-BUFFERD",
+        "serialBaudrate": 9600,
+        "serialDatabits": 8,
+        "serialStopbits": 1,
+        "serialParity": "none",
+        "serialConnectionDelay": 100,
+        "serialAsciiResponseStartDelimiter": "0x3A",
+        "unit_id": 1,
+        "commandDelay": 1,
+        "clientTimeout": 1000,
+        "reconnectOnTimeout": true,
+        "reconnectTimeout": 2000,
+        "parallelUnitIdsAllowed": true,
+        "showErrors": false,
+        "showWarnings": true,
+        "showLogs": true
+    },
+    {
+        "id": "15c84a642ebbcafc",
+        "type": "modbus-client",
+        "name": "modbus_slave",
+        "clienttype": "tcp",
+        "bufferCommands": true,
+        "stateLogEnabled": false,
+        "queueLogEnabled": false,
+        "failureLogEnabled": true,
+        "tcpHost": "127.0.0.1",
+        "tcpPort": 502,
+        "tcpType": "DEFAULT",
+        "serialPort": "/dev/ttyUSB",
+        "serialType": "RTU-BUFFERD",
+        "serialBaudrate": 9600,
+        "serialDatabits": 8,
+        "serialStopbits": 1,
+        "serialParity": "none",
+        "serialConnectionDelay": 100,
+        "serialAsciiResponseStartDelimiter": "0x3A",
+        "unit_id": 1,
+        "commandDelay": 1,
+        "clientTimeout": 1000,
+        "reconnectOnTimeout": true,
+        "reconnectTimeout": 2000,
+        "parallelUnitIdsAllowed": true,
+        "showErrors": false,
+        "showWarnings": true,
+        "showLogs": true
+    },
+    {
+        "id": "34b2f9dda3b014b6",
+        "type": "telegram bot",
+        "botname": "Demo_TyH_bot",
+        "usernames": "",
+        "chatids": "",
+        "baseapiurl": "",
+        "testenvironment": false,
+        "updatemode": "polling",
+        "pollinterval": 300,
+        "usesocks": false,
+        "sockshost": "",
+        "socksprotocol": "socks5",
+        "socksport": 6667,
+        "socksusername": "anonymous",
+        "sockspassword": "",
+        "bothost": "",
+        "botpath": "",
+        "localbothost": "0.0.0.0",
+        "localbotport": 8443,
+        "publicbotport": 8443,
+        "privatekey": "",
+        "certificate": "",
+        "useselfsignedcertificate": false,
+        "sslterminated": false,
+        "verboselogging": false
+    },
+    {
+        "id": "956e79e2f15b5c03",
+        "type": "ui-page",
+        "name": "Configuracion de Alarmas ",
+        "ui": "e7977c202a1dde97",
+        "path": "/failsconfig",
+        "icon": "alert",
+        "layout": "grid",
+        "theme": "373400230c6150ae",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "251e80fa757ffcfa",
+        "type": "ui-group",
+        "name": "Alarmas Temperatura",
+        "page": "956e79e2f15b5c03",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c788a6967bd01cbb",
+        "type": "ui-group",
+        "name": "Control de Proceso",
+        "page": "83d4c4073fea0b29",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a3cf85d224d7e2a7",
+        "type": "ui-group",
+        "name": "Parametros de Proceso",
+        "page": "83d4c4073fea0b29",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c7546d5f925155d7",
+        "type": "ui-group",
+        "name": "Alarmas",
+        "page": "83d4c4073fea0b29",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "31ec64223b5a2a72",
+        "type": "ui-group",
+        "name": "Medicion de Energia",
+        "page": "83d4c4073fea0b29",
+        "width": 6,
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "56b54067f16e5ff4",
+        "type": "ui-page",
+        "name": "Medicion de Energia",
+        "ui": "e7977c202a1dde97",
+        "path": "/energymessure",
+        "icon": "lightning-bolt-outline",
+        "layout": "grid",
+        "theme": "373400230c6150ae",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "fc1c701f8166368e",
+        "type": "ui-group",
+        "name": "Correo Electronico",
+        "page": "956e79e2f15b5c03",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "4dab17a987603f82",
+        "type": "ui-group",
+        "name": "Parametros",
+        "page": "56b54067f16e5ff4",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "4ed8a10f24e9783d",
+        "type": "s7 endpoint",
+        "d": true,
+        "transport": "iso-on-tcp",
+        "address": "192.168.100.168",
+        "port": "102",
+        "rack": "0",
+        "slot": "1",
+        "localtsaphi": "01",
+        "localtsaplo": "00",
+        "remotetsaphi": "01",
+        "remotetsaplo": "00",
+        "connmode": "rack-slot",
+        "adapter": "",
+        "busaddr": 2,
+        "cycletime": "500",
+        "timeout": 2000,
+        "name": "PLC_sim",
+        "vartable": [
+            {
+                "addr": "I0.0",
+                "name": "I0.0"
+            },
+            {
+                "addr": "I0.1",
+                "name": "I0.1"
+            },
+            {
+                "addr": "I0.2",
+                "name": "I0.2"
+            },
+            {
+                "addr": "Q0.1",
+                "name": "Q0.1"
+            },
+            {
+                "addr": "Q0.2",
+                "name": "Q0.2"
+            },
+            {
+                "addr": "Q0.3",
+                "name": "Q0.3"
+            },
+            {
+                "addr": "DB4,X0.0",
+                "name": "DB4,X0.0"
+            },
+            {
+                "addr": "IW64",
+                "name": "IW64"
+            },
+            {
+                "addr": "DB4,X0.1",
+                "name": "DB4-Encender"
+            },
+            {
+                "addr": "DB4,X0.2",
+                "name": "DB4-Detener"
+            },
+            {
+                "addr": "DB4,X0.3",
+                "name": "DB4-Falla"
+            },
+            {
+                "addr": "DB4,X0.4",
+                "name": "DB4-Bomba"
+            },
+            {
+                "addr": "DB4,X0.4",
+                "name": "DB4-ReconocerFalla"
+            },
+            {
+                "addr": "DB4,WORD2",
+                "name": "DB4-Rpm"
+            },
+            {
+                "addr": "DB4,WORD4",
+                "name": "DB4-temp"
+            }
+        ]
+    },
+    {
+        "id": "265b494533cfa20e",
+        "type": "ui-group",
+        "name": "Visualizacion",
+        "page": "83d4c4073fea0b29",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6cb564a991b2377f",
+        "type": "ui-group",
+        "name": "Alarma Humedad",
+        "page": "956e79e2f15b5c03",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "59c37f0fe6b7326d",
+        "type": "ui-group",
+        "name": "Alarma Bomba",
+        "page": "956e79e2f15b5c03",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "60b131aa63ec2482",
+        "type": "ui-group",
+        "name": "Telegram",
+        "page": "956e79e2f15b5c03",
+        "width": 6,
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6675155ba1ed7cc3",
+        "type": "ui-page",
+        "name": "EGRESO DIA",
+        "ui": "e7977c202a1dde97",
+        "path": "/egresos",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "373400230c6150ae",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "4f234ad185b8e34f",
+        "type": "ui-spacer",
+        "group": "",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 2,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "9f94bf1c792b81c0",
+        "type": "ui-spacer",
+        "group": "265b494533cfa20e",
+        "name": "spacer",
+        "order": 2,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "9f94c1cfe2746881",
+        "type": "ui-spacer",
+        "group": "265b494533cfa20e",
+        "name": "spacer",
+        "order": 4,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "9f94c39131d05155",
+        "type": "ui-spacer",
+        "group": "265b494533cfa20e",
+        "name": "spacer",
+        "order": 6,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "1736cf5ecdaeb9ac",
+        "type": "ui-group",
+        "name": "PROVEEDORES",
+        "page": "6675155ba1ed7cc3",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "1d7dc97006598cf2",
+        "type": "ui-group",
+        "name": "EGRESOS ",
+        "page": "6675155ba1ed7cc3",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "fe34672ecf587828",
+        "type": "function",
+        "z": "d0b958fb4813838e",
+        "name": "obtener fecha",
+        "func": "const fecha = new Date();\nconst anio = fecha.getFullYear();\nconst mes = ('0' +(fecha.getMonth()+1)).slice(-2); // agrega un cero al inicio y toma los dos ultimos caracteres\nconst dia = ('0' + fecha.getDate()).slice(-2);\nconst hora = ('0' + fecha.getHours()).slice(-2);\nconst minutos = ('0' + fecha.getMinutes()).slice(-2);\nconst segundos= ('0' + fecha.getSeconds()).slice(-2);\n\nlet timestamp = anio + '-' + mes + '-' + dia + ' ' + hora + ':' + minutos + ':' + segundos;\nflow.set(\"timestamp\",timestamp);\nmsg.timestamp = timestamp; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "eb2fdb9b4291c403",
+        "type": "trigger",
+        "z": "d0b958fb4813838e",
+        "name": "",
+        "op1": "1",
+        "op2": "0",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "-1",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 260,
+        "y": 80,
+        "wires": [
+            [
+                "fe34672ecf587828"
+            ]
+        ]
+    },
+    {
+        "id": "3dc2e423ac0b577c",
+        "type": "modbus-flex-getter",
+        "z": "d15bcc5f36b3eb38",
+        "name": "",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "server": "88a2b5d0c8319646",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "806dfbae0e7afca4"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "ebf4d9f6bfdfc451",
+        "type": "function",
+        "z": "d15bcc5f36b3eb38",
+        "name": "function 8",
+        "func": "msg.payload = { \n  value: msg.payload, //\n 'fc': 1, // codigo de funcion: que quiero hacer\n 'unitid': 0, // configuracion del modbus slave\n 'address': env.get(\"Address\") , // desde que direccion incia la lectura\n 'quantity': env.get(\"Quantity\") } // cantidad de holdin a leer    \n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 200,
+        "y": 100,
+        "wires": [
+            [
+                "3dc2e423ac0b577c"
+            ]
+        ]
+    },
+    {
+        "id": "806dfbae0e7afca4",
+        "type": "function",
+        "z": "d15bcc5f36b3eb38",
+        "name": "function 9",
+        "func": "const buf = Buffer.from(msg.payload.buffer); //del atributo payload toma buffer para convertirlo en un buffer\nconst value = buf.readFloatBE();//convertir el bueffer en un float Bigendian (en un solo numero 210,5)\nmsg.value = value;  // es valor se le asigna a un atribudo de msg \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e6def2323e83d159",
+        "type": "csv",
+        "z": "a1abea4b2002c0dd",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "all",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": false,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "c3c61409c528d07c"
+            ]
+        ]
+    },
+    {
+        "id": "354b255790d5b0cc",
+        "type": "file in",
+        "z": "a1abea4b2002c0dd",
+        "name": "Cargar_csv",
+        "filename": "FileNamePath",
+        "filenameType": "env",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 230,
+        "y": 100,
+        "wires": [
+            [
+                "e6def2323e83d159"
+            ]
+        ]
+    },
+    {
+        "id": "c3c61409c528d07c",
+        "type": "function",
+        "z": "a1abea4b2002c0dd",
+        "name": "corriente_promedio",
+        "func": "var datos = msg.payload\nvar sum_I = 0;\nvar columna = env.get(\"Columna\");\nvar corriente_prom = 0;\nfor (let index = 0; index < datos.length; index++) {\n    sum_I += datos[index].columna;\n}\ncorriente_prom = sum_I/datos.length;\nmsg.payload = corriente_prom.toString();\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e22953617d0941ab",
+        "type": "inject",
+        "z": "83e182cc34b71e81",
+        "name": "",
+        "props": [
+            {
+                "p": "numero1",
+                "v": "8",
+                "vt": "num"
+            },
+            {
+                "p": "numero2",
+                "v": "4",
+                "vt": "num"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 170,
+        "y": 40,
+        "wires": [
+            [
+                "be6fd16a4dd2772c"
+            ]
+        ]
+    },
+    {
+        "id": "be6fd16a4dd2772c",
+        "type": "function",
+        "z": "83e182cc34b71e81",
+        "name": "function node",
+        "func": "// metodo 1\nmsg.result = msg.numero1 + msg.numero2\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 40,
+        "wires": [
+            [
+                "8c9b4453eeae2e60"
+            ]
+        ]
+    },
+    {
+        "id": "8c9b4453eeae2e60",
+        "type": "debug",
+        "z": "83e182cc34b71e81",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "result",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "553147c8fb109906",
+        "type": "subflow:d0b958fb4813838e",
+        "z": "83e182cc34b71e81",
+        "name": "",
+        "x": 350,
+        "y": 140,
+        "wires": [
+            [
+                "51fe27aa7c4b235a"
+            ]
+        ]
+    },
+    {
+        "id": "07e16f7acb9f4b2d",
+        "type": "inject",
+        "z": "83e182cc34b71e81",
+        "name": "inicio",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 140,
+        "wires": [
+            [
+                "553147c8fb109906"
+            ]
+        ]
+    },
+    {
+        "id": "51fe27aa7c4b235a",
+        "type": "debug",
+        "z": "83e182cc34b71e81",
+        "name": "debug 26",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "timestamp",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "acbac46e1007d828",
+        "type": "inject",
+        "z": "83e182cc34b71e81",
+        "name": "fin",
+        "props": [
+            {
+                "p": "reset",
+                "v": "",
+                "vt": "date"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 180,
+        "wires": [
+            [
+                "553147c8fb109906"
+            ]
+        ]
+    },
+    {
+        "id": "c09fb4019b688e96",
+        "type": "inject",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "props": [
+            {
+                "p": "numero1",
+                "v": "70",
+                "vt": "num"
+            },
+            {
+                "p": "numero2",
+                "v": "4",
+                "vt": "num"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 120,
+        "wires": [
+            [
+                "8d4bd496d1967f6f"
+            ]
+        ]
+    },
+    {
+        "id": "8d4bd496d1967f6f",
+        "type": "function",
+        "z": "b8f6a935265222bb",
+        "name": "function node",
+        "func": "\nif (msg.numero1+msg.numero2 > 50){\n    msg.payload=msg.numero1+msg.numero2\n    return msg;\n}\nelse{\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 140,
+        "wires": [
+            [
+                "7baeff15476137a0"
+            ]
+        ]
+    },
+    {
+        "id": "7baeff15476137a0",
+        "type": "debug",
+        "z": "b8f6a935265222bb",
+        "name": "debug 13",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b12cd0511b9c684f",
+        "type": "inject",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 240,
+        "wires": [
+            [
+                "798b8feae9762ecc"
+            ]
+        ]
+    },
+    {
+        "id": "798b8feae9762ecc",
+        "type": "file in",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "filename": "",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 320,
+        "y": 240,
+        "wires": [
+            [
+                "4a53d8a3a9098c8b"
+            ]
+        ]
+    },
+    {
+        "id": "4a53d8a3a9098c8b",
+        "type": "csv",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "none",
+        "multi": "one",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 490,
+        "y": 240,
+        "wires": [
+            [
+                "e254ec5f7b0e930e",
+                "e6fef7313908a807"
+            ]
+        ]
+    },
+    {
+        "id": "e254ec5f7b0e930e",
+        "type": "debug",
+        "z": "b8f6a935265222bb",
+        "name": "debug 7",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "e6fef7313908a807",
+        "type": "function",
+        "z": "b8f6a935265222bb",
+        "name": "function 6",
+        "func": "flow.set(\"I_max\",msg.payload[0].corriente);\n\nfor (let index = 0; index < 5; index++) {\n    if (flow.get(\"I_max\") < msg.payload[index].corriente){\n        flow.set(\"I_max\",msg.payload[index].corriente);\n    }\nmsg.payload = flow.get(\"I_max\");\n}\nreturn msg;\n\n// se optiene la corriente maxima de todo el csv",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e9ab8d0953b53b2a",
+        "type": "function",
+        "z": "b8f6a935265222bb",
+        "name": "obtener fecha",
+        "func": "const fecha = new Date();\nconst anio = fecha.getFullYear();\nconst mes = ('0' +(fecha.getMonth()+1)).slice(-2); // agrega un cero al inicio y toma los dos ultimos caracteres\nconst dia = ('0' + fecha.getDate()).slice(-2);\nconst hora = ('0' + fecha.getHours()).slice(-2);\nconst minutos = ('0' + fecha.getMinutes()).slice(-2);\nconst segundos= ('0' + fecha.getSeconds()).slice(-2);\n\nlet timestamp = anio + '-' + mes + '-' + dia + ' ' + hora + ':' + minutos + ':' + segundos;\nflow.set(\"timestamp\",timestamp);\nmsg.payload = timestamp; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 380,
+        "wires": [
+            [
+                "39a9379f92bf0a9a"
+            ]
+        ]
+    },
+    {
+        "id": "7893a34597f0eef9",
+        "type": "inject",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 380,
+        "wires": [
+            [
+                "e9ab8d0953b53b2a"
+            ]
+        ]
+    },
+    {
+        "id": "39a9379f92bf0a9a",
+        "type": "debug",
+        "z": "b8f6a935265222bb",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "651dfa5c81f1d7b5",
+        "type": "inject",
+        "z": "c8378794ad5ab621",
+        "name": "",
+        "props": [
+            {
+                "p": "numero1",
+                "v": "8",
+                "vt": "num"
+            },
+            {
+                "p": "numero2",
+                "v": "4",
+                "vt": "num"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 210,
+        "y": 180,
+        "wires": [
+            [
+                "a1206e943d97f99c"
+            ]
+        ]
+    },
+    {
+        "id": "a1206e943d97f99c",
+        "type": "function",
+        "z": "c8378794ad5ab621",
+        "name": "function node",
+        "func": "if (msg.numero1+msg.numero2 > 50){\n    msg.payload=msg.numero1+msg.numero2\n    return [msg,null];\n}\nelse if(msg.numero1+msg.numero2 < 50){\n    msg.payload = msg.numero1 + msg.numero2\n    return [null,msg] ;\n}",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 180,
+        "wires": [
+            [
+                "970a661431143acf"
+            ],
+            [
+                "3753c05ada0c147b"
+            ]
+        ]
+    },
+    {
+        "id": "970a661431143acf",
+        "type": "debug",
+        "z": "c8378794ad5ab621",
+        "name": "mayor 50",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "3753c05ada0c147b",
+        "type": "debug",
+        "z": "c8378794ad5ab621",
+        "name": "menor 50",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "6e992584bb48b981",
+        "type": "inject",
+        "z": "4876e3d9c5eefca4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 120,
+        "wires": [
+            [
+                "324b3443d35c8f48"
+            ]
+        ]
+    },
+    {
+        "id": "324b3443d35c8f48",
+        "type": "function",
+        "z": "4876e3d9c5eefca4",
+        "name": "function 1",
+        "func": "context.set(\"prueba_context\",1); // variable solo para el nodo function\nflow.set(\"prueba_flow\",2); // variable solo para function y flow actual\nglobal.set(\"prueba_global\",3); // variables para funcion y todos los flows existentes\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 120,
+        "wires": [
+            [
+                "4ef0860a89bb7d6a"
+            ]
+        ]
+    },
+    {
+        "id": "4ef0860a89bb7d6a",
+        "type": "debug",
+        "z": "4876e3d9c5eefca4",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "59d493f83598985b",
+        "type": "inject",
+        "z": "4876e3d9c5eefca4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 180,
+        "wires": [
+            [
+                "06ce427a6b154968"
+            ]
+        ]
+    },
+    {
+        "id": "06ce427a6b154968",
+        "type": "function",
+        "z": "4876e3d9c5eefca4",
+        "name": "function 2",
+        "func": "msg.context = context.get(\"prueba_context\");\nmsg.flow = flow.get(\"prueba_flow\");\nmsg.global = global.get(\"prueba_global\");\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 180,
+        "wires": [
+            [
+                "2d97221e099f8720"
+            ]
+        ]
+    },
+    {
+        "id": "2d97221e099f8720",
+        "type": "debug",
+        "z": "4876e3d9c5eefca4",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "15181baf8b09132b",
+        "type": "function",
+        "z": "4876e3d9c5eefca4",
+        "name": "function 3",
+        "func": "let actual = msg.payload;\n\nif (flow.get(\"maximo\") === undefined){\n    flow.set(\"maximo\",actual);\n}\n\nif (actual > flow.get(\"maximo\")){\n    flow.set(\"maximo\",actual);\n}\n\nmsg.payload = flow.get(\"maximo\");\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 260,
+        "wires": [
+            [
+                "ad3c880458acf36d"
+            ]
+        ]
+    },
+    {
+        "id": "007fa475aef41076",
+        "type": "inject",
+        "z": "4876e3d9c5eefca4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "10",
+        "payloadType": "num",
+        "x": 130,
+        "y": 260,
+        "wires": [
+            [
+                "15181baf8b09132b"
+            ]
+        ]
+    },
+    {
+        "id": "ad3c880458acf36d",
+        "type": "debug",
+        "z": "4876e3d9c5eefca4",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "b738bed83954089c",
+        "type": "s7 in",
+        "z": "1e6745412845e6ed",
+        "d": true,
+        "endpoint": "0e86ade251762c24",
+        "mode": "single",
+        "variable": "entrada1",
+        "diff": true,
+        "name": "",
+        "x": 160,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b26065cb7562ff29",
+        "type": "inject",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 260,
+        "wires": [
+            [
+                "ee5e55a403906c2c"
+            ]
+        ]
+    },
+    {
+        "id": "69cc3b630367fed9",
+        "type": "modbus-flex-getter",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "server": "88a2b5d0c8319646",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 410,
+        "y": 260,
+        "wires": [
+            [
+                "10b634f4fa7b89db"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "a5b705fef5d90a96",
+        "type": "debug",
+        "z": "1e6745412845e6ed",
+        "name": "debug 5",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "bb2e80f51d6f950a",
+        "type": "modbus-read",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "Coil",
+        "adr": "0",
+        "quantity": "8",
+        "rate": "1",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "88a2b5d0c8319646",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 210,
+        "y": 140,
+        "wires": [
+            [
+                "4e4b258bc0326f5e"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "4e4b258bc0326f5e",
+        "type": "debug",
+        "z": "1e6745412845e6ed",
+        "name": "debug 6",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "ee5e55a403906c2c",
+        "type": "function",
+        "z": "1e6745412845e6ed",
+        "name": "function 4",
+        "func": "msg.payload = { \n  value: msg.payload, //\n 'fc': 3, // codigo de funcion: que quiero hacer\n 'unitid': 1, // configuracion del modbus slave\n 'address': 0 , // desde que direccion incia la lectura\n 'quantity': 3 } // cantidad de holdin a leer    \n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 240,
+        "y": 260,
+        "wires": [
+            [
+                "69cc3b630367fed9"
+            ]
+        ]
+    },
+    {
+        "id": "10b634f4fa7b89db",
+        "type": "function",
+        "z": "1e6745412845e6ed",
+        "name": "function 5",
+        "func": "const buf = Buffer.from(msg.payload.buffer); //del atributo payload toma buffer para convertirlo en un buffer\nconst value = buf.readFloatBE();//convertir el bueffer en un float Bigendian (en un solo numero 210,5)\nmsg.value = value;  // es valor se le asigna a un atribudo de msg \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 240,
+        "wires": [
+            [
+                "a5b705fef5d90a96"
+            ]
+        ]
+    },
+    {
+        "id": "bd8b863fa904502c",
+        "type": "change",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "temperatura",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 300,
+        "y": 420,
+        "wires": [
+            [
+                "329ca46cba8f68f1"
+            ]
+        ]
+    },
+    {
+        "id": "1ecf6945f259f7c8",
+        "type": "inject",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "hola",
+        "payloadType": "str",
+        "x": 90,
+        "y": 400,
+        "wires": [
+            [
+                "bd8b863fa904502c",
+                "ca8a3ac00ce58627"
+            ]
+        ]
+    },
+    {
+        "id": "329ca46cba8f68f1",
+        "type": "debug",
+        "z": "1e6745412845e6ed",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "ca8a3ac00ce58627",
+        "type": "function",
+        "z": "1e6745412845e6ed",
+        "name": "function 7",
+        "func": "msg.payload = flow.get(\"temperatura\")\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 460,
+        "wires": [
+            [
+                "329ca46cba8f68f1"
+            ]
+        ]
+    },
+    {
+        "id": "04b2a1f4f15830a5",
+        "type": "mqtt out",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "",
+        "x": 550,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "22184742744e471a",
+        "type": "subflow:d15bcc5f36b3eb38",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "env": [
+            {
+                "name": "Address",
+                "value": "0",
+                "type": "num"
+            },
+            {
+                "name": "Quantity",
+                "value": "5",
+                "type": "num"
+            }
+        ],
+        "x": 370,
+        "y": 540,
+        "wires": [
+            [
+                "029f264bad712232"
+            ]
+        ]
+    },
+    {
+        "id": "004f5cb8c46718bc",
+        "type": "inject",
+        "z": "1e6745412845e6ed",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 540,
+        "wires": [
+            [
+                "22184742744e471a"
+            ]
+        ]
+    },
+    {
+        "id": "029f264bad712232",
+        "type": "debug",
+        "z": "1e6745412845e6ed",
+        "name": "debug 27",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "cc8cb487181ff439",
+        "type": "modbus-read",
+        "z": "1953559f631c0aa4",
+        "name": "",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "1",
+        "dataType": "Coil",
+        "adr": "0",
+        "quantity": "4",
+        "rate": "1",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "15c84a642ebbcafc",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 190,
+        "y": 160,
+        "wires": [
+            [
+                "bfb76787cb70af81"
+            ],
+            [
+                "5911d9b13e47463f"
+            ]
+        ]
+    },
+    {
+        "id": "bfb76787cb70af81",
+        "type": "debug",
+        "z": "1953559f631c0aa4",
+        "name": "debug 10",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "5911d9b13e47463f",
+        "type": "debug",
+        "z": "1953559f631c0aa4",
+        "name": "debug 11",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "25b8e893a6140507",
+        "type": "inject",
+        "z": "c06be2500b8b229d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 80,
+        "wires": [
+            [
+                "e901bd97ca093c1d"
+            ]
+        ]
+    },
+    {
+        "id": "e901bd97ca093c1d",
+        "type": "file in",
+        "z": "c06be2500b8b229d",
+        "name": "Cargar_csv",
+        "filename": "C:\\\\Users\\\\mjmartin\\\\Documents\\\\CursoIngeLearn\\\\NodeRed\\\\datos.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 270,
+        "y": 80,
+        "wires": [
+            [
+                "3cfc152670bc5d1c"
+            ]
+        ]
+    },
+    {
+        "id": "3cfc152670bc5d1c",
+        "type": "csv",
+        "z": "c06be2500b8b229d",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "all",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": false,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 410,
+        "y": 80,
+        "wires": [
+            [
+                "e0409a0c25e394bb",
+                "5d7acf972bdc7a16"
+            ]
+        ]
+    },
+    {
+        "id": "e0409a0c25e394bb",
+        "type": "debug",
+        "z": "c06be2500b8b229d",
+        "name": "debug 12",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "5d7acf972bdc7a16",
+        "type": "function",
+        "z": "c06be2500b8b229d",
+        "name": "pot_max",
+        "func": "var datos = msg.payload\nflow.set(\"p_max\",datos[0].potencia);\n\nfor (let index = 0; index < datos.length; index++) {\n    if (flow.get(\"p_max\") < datos[index].potencia){\n        flow.set(\"p_max\",datos[index].potencia);\n    }\nmsg.payload = flow.get(\"p_max\");\n}\nreturn msg;\n\n// se optiene la corriente maxima de todo el csv",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 140,
+        "wires": [
+            [
+                "260a8ebf05ecd8b4",
+                "d15cf2f96db1d3eb"
+            ]
+        ]
+    },
+    {
+        "id": "260a8ebf05ecd8b4",
+        "type": "debug",
+        "z": "c06be2500b8b229d",
+        "name": "debug 14",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "d15cf2f96db1d3eb",
+        "type": "link out",
+        "z": "c06be2500b8b229d",
+        "name": "link out 1",
+        "mode": "return",
+        "links": [],
+        "x": 515,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "ee2ba222aacec4e5",
+        "type": "link in",
+        "z": "c06be2500b8b229d",
+        "name": "link in 1",
+        "links": [],
+        "x": 365,
+        "y": 300,
+        "wires": [
+            [
+                "81c6c5b2f82644d0"
+            ]
+        ]
+    },
+    {
+        "id": "e1617c54930dd47e",
+        "type": "debug",
+        "z": "c06be2500b8b229d",
+        "name": "debug 17",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "81c6c5b2f82644d0",
+        "type": "function",
+        "z": "c06be2500b8b229d",
+        "name": "pot_max2",
+        "func": "\nmsg.payload = \"la corriente es: \" + msg.payload\n\nreturn msg;\n\n// se optiene la corriente maxima de todo el csv",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 300,
+        "wires": [
+            [
+                "e1617c54930dd47e"
+            ]
+        ]
+    },
+    {
+        "id": "2f633b9eadf271e1",
+        "type": "link call",
+        "z": "c06be2500b8b229d",
+        "name": "",
+        "links": [
+            "17a5992ee513fd3c"
+        ],
+        "linkType": "static",
+        "timeout": "30",
+        "x": 440,
+        "y": 420,
+        "wires": [
+            [
+                "6ab5d07cf101dc62"
+            ]
+        ]
+    },
+    {
+        "id": "17a5992ee513fd3c",
+        "type": "link in",
+        "z": "c06be2500b8b229d",
+        "name": "link in 3",
+        "links": [],
+        "x": 155,
+        "y": 180,
+        "wires": [
+            [
+                "e901bd97ca093c1d"
+            ]
+        ]
+    },
+    {
+        "id": "6a7477ca5cd0acab",
+        "type": "inject",
+        "z": "c06be2500b8b229d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 260,
+        "y": 440,
+        "wires": [
+            [
+                "2f633b9eadf271e1"
+            ]
+        ]
+    },
+    {
+        "id": "6ab5d07cf101dc62",
+        "type": "debug",
+        "z": "c06be2500b8b229d",
+        "name": "debug 19",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "cc62e56d472d2eae",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 100,
+        "wires": [
+            [
+                "b1409e4a87030111"
+            ]
+        ]
+    },
+    {
+        "id": "b1409e4a87030111",
+        "type": "file in",
+        "z": "ced9e6a9a21f0a57",
+        "name": "Cargar_csv",
+        "filename": "C:\\\\Users\\\\mjmartin\\\\Documents\\\\CursoIngeLearn\\\\NodeRed\\\\datos.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 270,
+        "y": 100,
+        "wires": [
+            [
+                "b59521558560c130"
+            ]
+        ]
+    },
+    {
+        "id": "b59521558560c130",
+        "type": "csv",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "all",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": false,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 410,
+        "y": 100,
+        "wires": [
+            [
+                "66f3a255d232f7f8",
+                "0742f8a30390f970"
+            ]
+        ]
+    },
+    {
+        "id": "66f3a255d232f7f8",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 15",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "0742f8a30390f970",
+        "type": "function",
+        "z": "ced9e6a9a21f0a57",
+        "name": "corriente_promedio",
+        "func": "var datos = msg.payload\nvar sum_I = 0;\nvar corriente_prom = 0;\nfor (let index = 0; index < datos.length; index++) {\n    sum_I += Number(datos[index].corriente);\n}\ncorriente_prom = sum_I/datos.length;\nmsg.payload = corriente_prom.toString();\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 160,
+        "wires": [
+            [
+                "3f716e1fc2a1ce4a"
+            ]
+        ]
+    },
+    {
+        "id": "3f716e1fc2a1ce4a",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 16",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "7719e16ca0c36e0a",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 18",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "6af5884c7202dffd",
+        "type": "function",
+        "z": "ced9e6a9a21f0a57",
+        "name": "pot_max2",
+        "func": "\nmsg.payload = \"la corriente es: \" + msg.payload + \" desde otro flow\"\n\nreturn msg;\n\n// se optiene la corriente maxima de todo el csv",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 200,
+        "wires": [
+            [
+                "7719e16ca0c36e0a"
+            ]
+        ]
+    },
+    {
+        "id": "eae011ce0875aa1d",
+        "type": "link in",
+        "z": "ced9e6a9a21f0a57",
+        "name": "link in 2",
+        "links": [],
+        "x": 215,
+        "y": 200,
+        "wires": [
+            [
+                "6af5884c7202dffd"
+            ]
+        ]
+    },
+    {
+        "id": "be06b5e153d09c0c",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "hola",
+        "payloadType": "str",
+        "x": 110,
+        "y": 440,
+        "wires": [
+            [
+                "fce6da7d89c94a94",
+                "804d505ee3fcf314"
+            ]
+        ]
+    },
+    {
+        "id": "fce6da7d89c94a94",
+        "type": "delay",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "5",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 320,
+        "y": 440,
+        "wires": [
+            [
+                "c046fc56a03d180d"
+            ]
+        ]
+    },
+    {
+        "id": "804d505ee3fcf314",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 20",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "c046fc56a03d180d",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 21",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "fb1599ab646a508e",
+        "type": "trigger",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "op1": "conectado",
+        "op2": "deconectado",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "-1",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 320,
+        "y": 520,
+        "wires": [
+            [
+                "4a989cb28104c6e7"
+            ]
+        ]
+    },
+    {
+        "id": "6bf67432f2c0b786",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 520,
+        "wires": [
+            [
+                "fb1599ab646a508e"
+            ]
+        ]
+    },
+    {
+        "id": "4a989cb28104c6e7",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 22",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "6cc7ae602cca0201",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "reset",
+                "v": "",
+                "vt": "date"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 580,
+        "wires": [
+            [
+                "fb1599ab646a508e"
+            ]
+        ]
+    },
+    {
+        "id": "8f08a4f8ea846211",
+        "type": "switch",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "20",
+                "vt": "str"
+            },
+            {
+                "t": "gt",
+                "v": "25",
+                "vt": "str"
+            },
+            {
+                "t": "cont",
+                "v": "hola",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 450,
+        "y": 680,
+        "wires": [
+            [
+                "4fd77a2af2b1c8bd"
+            ],
+            [
+                "ac72a2d52efce65a"
+            ],
+            [
+                "ca250b71ee708849"
+            ]
+        ]
+    },
+    {
+        "id": "8b54b1ef6761ebfe",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "20",
+        "payloadType": "str",
+        "x": 170,
+        "y": 660,
+        "wires": [
+            [
+                "8f08a4f8ea846211"
+            ]
+        ]
+    },
+    {
+        "id": "669e69c002329a1c",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "26",
+        "payloadType": "str",
+        "x": 170,
+        "y": 700,
+        "wires": [
+            [
+                "8f08a4f8ea846211"
+            ]
+        ]
+    },
+    {
+        "id": "d2cb0bc83f0b7712",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "hola como estas",
+        "payloadType": "str",
+        "x": 200,
+        "y": 740,
+        "wires": [
+            [
+                "8f08a4f8ea846211"
+            ]
+        ]
+    },
+    {
+        "id": "4fd77a2af2b1c8bd",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 23",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 620,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "ac72a2d52efce65a",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 24",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "ca250b71ee708849",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 25",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "2a8612a867e66cbf",
+        "type": "subflow:a1abea4b2002c0dd",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "env": [
+            {
+                "name": "FileNamePath",
+                "value": "C:\\\\Users\\\\mjmartin\\\\Documents\\\\CursoIngeLearn\\\\NodeRed\\\\datos.csv",
+                "type": "str"
+            },
+            {
+                "name": "Columna",
+                "value": "corriente",
+                "type": "str"
+            }
+        ],
+        "x": 350,
+        "y": 260,
+        "wires": [
+            [
+                "546bf83a63f152f8"
+            ]
+        ]
+    },
+    {
+        "id": "729f6956f6957127",
+        "type": "inject",
+        "z": "ced9e6a9a21f0a57",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 260,
+        "wires": [
+            [
+                "2a8612a867e66cbf"
+            ]
+        ]
+    },
+    {
+        "id": "546bf83a63f152f8",
+        "type": "debug",
+        "z": "ced9e6a9a21f0a57",
+        "name": "debug 28",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "2e453d9183926431",
+        "type": "telegram receiver",
+        "z": "8fb6424e9abc0f82",
+        "name": "",
+        "bot": "34b2f9dda3b014b6",
+        "saveDataDir": "",
+        "filterCommands": false,
+        "x": 210,
+        "y": 140,
+        "wires": [
+            [
+                "a71710280d63cae5",
+                "000161ec0b07e649",
+                "36861728f4bacc3b"
+            ],
+            [
+                "6a7bf18c78521940"
+            ]
+        ]
+    },
+    {
+        "id": "a71710280d63cae5",
+        "type": "debug",
+        "z": "8fb6424e9abc0f82",
+        "name": "debug 29",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "000161ec0b07e649",
+        "type": "debug",
+        "z": "8fb6424e9abc0f82",
+        "name": "debug 30",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "originalMessage",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "6a7bf18c78521940",
+        "type": "debug",
+        "z": "8fb6424e9abc0f82",
+        "name": "debug 31",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "36861728f4bacc3b",
+        "type": "function",
+        "z": "8fb6424e9abc0f82",
+        "name": "function 10",
+        "func": "if (msg.payload.content == \"info\"){\n    flow.set(\"dato\",\"45\")\n    return msg; \n}\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 200,
+        "wires": [
+            [
+                "9d23d511364cd3f7",
+                "c542b9edc6e4ddd3"
+            ]
+        ]
+    },
+    {
+        "id": "be15697792333765",
+        "type": "switch",
+        "z": "8fb6424e9abc0f82",
+        "name": "",
+        "property": "payload.content",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "info",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 250,
+        "y": 200,
+        "wires": [
+            [
+                "36861728f4bacc3b"
+            ]
+        ]
+    },
+    {
+        "id": "9d23d511364cd3f7",
+        "type": "debug",
+        "z": "8fb6424e9abc0f82",
+        "name": "debug 32",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "999c132f3e790a34",
+        "type": "telegram sender",
+        "z": "8fb6424e9abc0f82",
+        "name": "",
+        "bot": "34b2f9dda3b014b6",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 350,
+        "y": 400,
+        "wires": [
+            [
+                "9683a19f19f0d51e"
+            ]
+        ]
+    },
+    {
+        "id": "c542b9edc6e4ddd3",
+        "type": "function",
+        "z": "8fb6424e9abc0f82",
+        "name": "function 11",
+        "func": "msg.payload = {\n    content:flow.get(\"dato\"),\n    type:\"message\",\n    chatId:\"5871687785\"\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 360,
+        "wires": [
+            [
+                "999c132f3e790a34"
+            ]
+        ]
+    },
+    {
+        "id": "5b53532e612ff52a",
+        "type": "inject",
+        "z": "8fb6424e9abc0f82",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 400,
+        "wires": [
+            [
+                "c542b9edc6e4ddd3"
+            ]
+        ]
+    },
+    {
+        "id": "9683a19f19f0d51e",
+        "type": "debug",
+        "z": "8fb6424e9abc0f82",
+        "name": "debug 33",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "e20808a112497165",
+        "type": "comment",
+        "z": "2ed96c4b9f97345d",
+        "name": "links node-red develop",
+        "info": "iconos: mdi \nhttps://pictogrammers.com/library/mdi/\n",
+        "x": 220,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "48a80bfd80cff83a",
+        "type": "ui-button",
+        "z": "2ed96c4b9f97345d",
+        "group": "c788a6967bd01cbb",
+        "name": "",
+        "label": "Encender",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 180,
+        "y": 100,
+        "wires": [
+            [
+                "04f7534e4c050c4c"
+            ]
+        ]
+    },
+    {
+        "id": "4965e0c87ae68b72",
+        "type": "ui-button",
+        "z": "2ed96c4b9f97345d",
+        "group": "c788a6967bd01cbb",
+        "name": "",
+        "label": "Detener",
+        "order": 3,
+        "width": "3",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 180,
+        "y": 140,
+        "wires": [
+            [
+                "b71281c77cf731bb"
+            ]
+        ]
+    },
+    {
+        "id": "11a6455b4343ed01",
+        "type": "ui-button",
+        "z": "2ed96c4b9f97345d",
+        "group": "c788a6967bd01cbb",
+        "name": "",
+        "label": "Reconocer Falla",
+        "order": 4,
+        "width": "3",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 200,
+        "y": 180,
+        "wires": [
+            [
+                "bc5676c0bb784faa"
+            ]
+        ]
+    },
+    {
+        "id": "2042a7db5c473ec4",
+        "type": "ui-led",
+        "z": "2ed96c4b9f97345d",
+        "name": "Estado Bomba",
+        "group": "c788a6967bd01cbb",
+        "order": 6,
+        "width": 3,
+        "height": 0,
+        "label": "Estado Bomba",
+        "labelPlacement": "left",
+        "labelAlignment": "center",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#f3f0ff"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 500,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "064b01c78b122d60",
+        "type": "ui-led",
+        "z": "2ed96c4b9f97345d",
+        "name": "Estado Falla",
+        "group": "c788a6967bd01cbb",
+        "order": 7,
+        "width": 3,
+        "height": 0,
+        "label": "Estado Falla",
+        "labelPlacement": "left",
+        "labelAlignment": "center",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#f3f0ff"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#e5f948"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 490,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "a0553f183b06d72f",
+        "type": "ui-text",
+        "z": "2ed96c4b9f97345d",
+        "group": "c788a6967bd01cbb",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "Velocidad de bomba [rpm]: ",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 540,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "08eea36a198f20cb",
+        "type": "ui-template",
+        "z": "2ed96c4b9f97345d",
+        "group": "c788a6967bd01cbb",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 2,
+        "width": "3",
+        "height": "3",
+        "head": "",
+        "format": "\n<style>\n    .resize {\n        max-width: 100%;\n    }\n</style>\n<img src = \"http://localhost:1880/motor.jpg\" class = \"resize\">",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 480,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10159a6a2060d510",
+        "type": "s7 in",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "mode": "single",
+        "variable": "DB4-Bomba",
+        "diff": true,
+        "name": "",
+        "x": 190,
+        "y": 300,
+        "wires": [
+            [
+                "2042a7db5c473ec4"
+            ]
+        ]
+    },
+    {
+        "id": "318cdcafeb1d76b5",
+        "type": "s7 out",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "variable": "DB4-Encender",
+        "name": "Encender Bomba",
+        "x": 570,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "0b638bd73a3c3091",
+        "type": "s7 in",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "mode": "single",
+        "variable": "DB4-Falla",
+        "diff": true,
+        "name": "",
+        "x": 180,
+        "y": 360,
+        "wires": [
+            [
+                "064b01c78b122d60",
+                "8368145189af9a51"
+            ]
+        ]
+    },
+    {
+        "id": "81525de1171160f6",
+        "type": "s7 out",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "variable": "DB4-Detener",
+        "name": "Detener Bomba",
+        "x": 560,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "6b684a4fecf71a4f",
+        "type": "s7 out",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "variable": "I0.2",
+        "name": "ReconocerFalla",
+        "x": 560,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "04f7534e4c050c4c",
+        "type": "trigger",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "op1": "true",
+        "op2": "false",
+        "op1type": "bool",
+        "op2type": "bool",
+        "duration": "100",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "ms",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "318cdcafeb1d76b5"
+            ]
+        ]
+    },
+    {
+        "id": "b71281c77cf731bb",
+        "type": "trigger",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "op1": "true",
+        "op2": "false",
+        "op1type": "bool",
+        "op2type": "bool",
+        "duration": "100",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "ms",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 370,
+        "y": 140,
+        "wires": [
+            [
+                "81525de1171160f6"
+            ]
+        ]
+    },
+    {
+        "id": "bc5676c0bb784faa",
+        "type": "trigger",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "op1": "true",
+        "op2": "false",
+        "op1type": "bool",
+        "op2type": "bool",
+        "duration": "100",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "ms",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 370,
+        "y": 180,
+        "wires": [
+            [
+                "6b684a4fecf71a4f"
+            ]
+        ]
+    },
+    {
+        "id": "37702a3818c37e90",
+        "type": "ui-notification",
+        "z": "2ed96c4b9f97345d",
+        "ui": "e7977c202a1dde97",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "0",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Aceptar",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": true,
+        "className": "",
+        "name": "Falla Bomba",
+        "x": 630,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bdb804f7f53d405f",
+        "type": "template",
+        "z": "2ed96c4b9f97345d",
+        "name": "contenido",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "<h3><b>Fallo en la Bomba</b></h3>\n<p>Revisar posibles filtraciones</p>",
+        "output": "str",
+        "x": 420,
+        "y": 600,
+        "wires": [
+            [
+                "37702a3818c37e90"
+            ]
+        ]
+    },
+    {
+        "id": "55597d7089d7ad3c",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "be26830d88f71323",
+        "type": "ui-notification",
+        "z": "2ed96c4b9f97345d",
+        "ui": "e7977c202a1dde97",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "0",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Aceptar",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": true,
+        "className": "",
+        "name": "Falla Temperatura elevada",
+        "x": 680,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "833e4683e577484e",
+        "type": "template",
+        "z": "2ed96c4b9f97345d",
+        "name": "contenido",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "<h3><b>Fallo Temperatura Elevada</b></h3>\n<p>Revisar sistema de ventilacion</p>\n<p>Temperatura = {{payload}}</p>",
+        "output": "str",
+        "x": 420,
+        "y": 660,
+        "wires": [
+            [
+                "be26830d88f71323"
+            ]
+        ]
+    },
+    {
+        "id": "4a3941502f75fc97",
+        "type": "ui-notification",
+        "z": "2ed96c4b9f97345d",
+        "ui": "e7977c202a1dde97",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "0",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Aceptar",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": true,
+        "className": "",
+        "name": "Falla Humeda Elevada",
+        "x": 660,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dfc637f14c42f201",
+        "type": "template",
+        "z": "2ed96c4b9f97345d",
+        "name": "contenido",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "<h3><b>Fallo  elevada</b></h3>\n<p>Revisar sistema de condensados</p>\n<p>Humedad = {{payload}}</p>",
+        "output": "str",
+        "x": 420,
+        "y": 700,
+        "wires": [
+            [
+                "4a3941502f75fc97"
+            ]
+        ]
+    },
+    {
+        "id": "27087c9607fbdd24",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "25",
+        "payloadType": "str",
+        "x": 110,
+        "y": 660,
+        "wires": [
+            [
+                "2363b1efa8a34e1b"
+            ]
+        ]
+    },
+    {
+        "id": "4c7e2536facbe49c",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "50",
+        "payloadType": "str",
+        "x": 110,
+        "y": 700,
+        "wires": [
+            [
+                "0a9db4e9271aaf72"
+            ]
+        ]
+    },
+    {
+        "id": "6622550e10ae42d8",
+        "type": "ui-gauge",
+        "z": "2ed96c4b9f97345d",
+        "name": "Medidor Temperatura",
+        "group": "a3cf85d224d7e2a7",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "20",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": "0",
+        "sizeGap": "0",
+        "sizeKeyThickness": "32",
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "75d88d2ca5c27c77",
+        "type": "ui-gauge",
+        "z": "2ed96c4b9f97345d",
+        "name": "Medidor Humedad",
+        "group": "a3cf85d224d7e2a7",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "20",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "45",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "60",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "20",
+        "max": "70",
+        "sizeThickness": "0",
+        "sizeGap": "0",
+        "sizeKeyThickness": "32",
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 730,
+        "y": 800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0cbf974402578dd7",
+        "type": "s7 in",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "mode": "single",
+        "variable": "DB4-Rpm",
+        "diff": true,
+        "name": "In Analog",
+        "x": 180,
+        "y": 420,
+        "wires": [
+            [
+                "a0553f183b06d72f"
+            ]
+        ]
+    },
+    {
+        "id": "1e35d8538bd31d03",
+        "type": "s7 in",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "mode": "single",
+        "variable": "DB4-temp",
+        "diff": true,
+        "name": "Temp Analog",
+        "x": 150,
+        "y": 820,
+        "wires": [
+            [
+                "de2a3983116d0e4c",
+                "04b8f9bfad9cafce"
+            ]
+        ]
+    },
+    {
+        "id": "f47a0705f0e95ab5",
+        "type": "function",
+        "z": "2ed96c4b9f97345d",
+        "name": "Dos decimales",
+        "func": "msg.payload = msg.payload.toFixed(2);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 760,
+        "wires": [
+            [
+                "6622550e10ae42d8"
+            ]
+        ]
+    },
+    {
+        "id": "de2a3983116d0e4c",
+        "type": "range",
+        "z": "2ed96c4b9f97345d",
+        "minin": "0",
+        "maxin": "27648",
+        "minout": "0",
+        "maxout": "50",
+        "action": "scale",
+        "round": false,
+        "property": "payload",
+        "name": "escalar temperatura",
+        "x": 320,
+        "y": 760,
+        "wires": [
+            [
+                "f47a0705f0e95ab5"
+            ]
+        ]
+    },
+    {
+        "id": "04b8f9bfad9cafce",
+        "type": "range",
+        "z": "2ed96c4b9f97345d",
+        "minin": "0",
+        "maxin": "27648",
+        "minout": "70",
+        "maxout": "20",
+        "action": "scale",
+        "round": false,
+        "property": "payload",
+        "name": "escalar temperatura",
+        "x": 320,
+        "y": 860,
+        "wires": [
+            [
+                "5253af9345022a38"
+            ]
+        ]
+    },
+    {
+        "id": "5253af9345022a38",
+        "type": "function",
+        "z": "2ed96c4b9f97345d",
+        "name": "Dos decimales",
+        "func": "msg.payload = msg.payload.toFixed(2);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 860,
+        "wires": [
+            [
+                "75d88d2ca5c27c77"
+            ]
+        ]
+    },
+    {
+        "id": "22ac27be2e3e36c5",
+        "type": "ui-slider",
+        "z": "2ed96c4b9f97345d",
+        "group": "a3cf85d224d7e2a7",
+        "name": "",
+        "label": "RPM",
+        "tooltip": "",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "true",
+        "min": 0,
+        "max": "3000",
+        "step": "1",
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "grey",
+        "colorTrack": "green",
+        "colorThumb": "black",
+        "showTextField": false,
+        "x": 150,
+        "y": 1040,
+        "wires": [
+            [
+                "c438d427b5f34f26"
+            ]
+        ]
+    },
+    {
+        "id": "5bb2fac758f8695b",
+        "type": "ui-button",
+        "z": "2ed96c4b9f97345d",
+        "group": "a3cf85d224d7e2a7",
+        "name": "Aceptar",
+        "label": "Aceptar",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 160,
+        "y": 1080,
+        "wires": [
+            [
+                "1d9a31474e8a5c3a"
+            ]
+        ]
+    },
+    {
+        "id": "7410bfafce5656f8",
+        "type": "ui-text",
+        "z": "2ed96c4b9f97345d",
+        "group": "a3cf85d224d7e2a7",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Configurar parametros de la bomba (rpm): ",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payloads",
+        "valueType": "msg",
+        "x": 600,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "c438d427b5f34f26",
+        "type": "change",
+        "z": "2ed96c4b9f97345d",
+        "name": "guardar Variable",
+        "rules": [
+            {
+                "t": "set",
+                "p": "RPM",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 300,
+        "y": 1040,
+        "wires": [
+            [
+                "7410bfafce5656f8"
+            ]
+        ]
+    },
+    {
+        "id": "1d9a31474e8a5c3a",
+        "type": "function",
+        "z": "2ed96c4b9f97345d",
+        "name": "Definir rpm para plc",
+        "func": "let RPM = flow.get(\"RPM\");\nif (RPM != undefined) {\n    msg.payload = RPM;\n    return msg;\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 1080,
+        "wires": [
+            [
+                "77e7ef3a1a276bed"
+            ]
+        ]
+    },
+    {
+        "id": "77e7ef3a1a276bed",
+        "type": "s7 out",
+        "z": "2ed96c4b9f97345d",
+        "endpoint": "4ed8a10f24e9783d",
+        "variable": "DB4-Rpm",
+        "name": "",
+        "x": 520,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "bdc1f6ac0662cf26",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Alarma temperatura",
+        "label": "Activad/Desactivar",
+        "group": "251e80fa757ffcfa",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 200,
+        "y": 1180,
+        "wires": [
+            [
+                "1d22148dced77872"
+            ]
+        ]
+    },
+    {
+        "id": "2d52875dace440d7",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Alarma Humedad",
+        "label": "Activar/Desactivar",
+        "group": "6cb564a991b2377f",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 190,
+        "y": 1220,
+        "wires": [
+            [
+                "4b4d3e878f68cf7b"
+            ]
+        ]
+    },
+    {
+        "id": "810f057ce0f81025",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Alarma Bomba",
+        "label": "Activar Desactivar",
+        "group": "59c37f0fe6b7326d",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 180,
+        "y": 1260,
+        "wires": [
+            [
+                "033c3775dffe9483"
+            ]
+        ]
+    },
+    {
+        "id": "1d22148dced77872",
+        "type": "change",
+        "z": "2ed96c4b9f97345d",
+        "name": "Guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "alarma_temp",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 430,
+        "y": 1180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4b4d3e878f68cf7b",
+        "type": "change",
+        "z": "2ed96c4b9f97345d",
+        "name": "Guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "alarma_hum",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 430,
+        "y": 1220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "033c3775dffe9483",
+        "type": "change",
+        "z": "2ed96c4b9f97345d",
+        "name": "Guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "alarma_bomba",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 430,
+        "y": 1260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2363b1efa8a34e1b",
+        "type": "switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Condicional ",
+        "property": "alarma_temp",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 250,
+        "y": 660,
+        "wires": [
+            [
+                "833e4683e577484e"
+            ]
+        ]
+    },
+    {
+        "id": "0a9db4e9271aaf72",
+        "type": "switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Condicional ",
+        "property": "alarma_hum",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 250,
+        "y": 700,
+        "wires": [
+            [
+                "dfc637f14c42f201"
+            ]
+        ]
+    },
+    {
+        "id": "8368145189af9a51",
+        "type": "switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "Condicional ",
+        "property": "alarma_bomba",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 290,
+        "y": 520,
+        "wires": [
+            [
+                "bdb804f7f53d405f"
+            ]
+        ]
+    },
+    {
+        "id": "101000ca0c088f7f",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "label": "Parametros del Proceso",
+        "group": "265b494533cfa20e",
+        "order": 1,
+        "width": 3,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 210,
+        "y": 1400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7af2f7c323a1efcf",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "label": "Alarmas",
+        "group": "265b494533cfa20e",
+        "order": 5,
+        "width": 2,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 160,
+        "y": 1440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "af29761fdcb00db7",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "label": "Medicion de Energia ",
+        "group": "265b494533cfa20e",
+        "order": 3,
+        "width": 2,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 200,
+        "y": 1480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d5a80f9ca08ad9bf",
+        "type": "ui-switch",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "label": "Control del Proceso",
+        "group": "265b494533cfa20e",
+        "order": 7,
+        "width": 2,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 190,
+        "y": 1360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5038c00e7187af8b",
+        "type": "ui-gauge",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "group": "31ec64223b5a2a72",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "2",
+        "height": "2",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Potencia",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "kW",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "25",
+        "sizeThickness": 16,
+        "sizeGap": "2",
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 660,
+        "y": 1340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d2f10abdd880eb28",
+        "type": "ui-gauge",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "group": "31ec64223b5a2a72",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "2",
+        "height": "2",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Voltaje",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "V",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#463dbd",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "220",
+        "sizeThickness": 16,
+        "sizeGap": "2",
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 650,
+        "y": 1380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "54409e3d8c087f88",
+        "type": "ui-gauge",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "group": "31ec64223b5a2a72",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "2",
+        "height": "2",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Corriente",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "A",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#3d9dbd",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "14",
+        "sizeThickness": 16,
+        "sizeGap": "2",
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 660,
+        "y": 1420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "468ba53dfbe763f8",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "23",
+        "payloadType": "num",
+        "x": 470,
+        "y": 1340,
+        "wires": [
+            [
+                "5038c00e7187af8b"
+            ]
+        ]
+    },
+    {
+        "id": "3c9ba5ac790ab10c",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "221",
+        "payloadType": "num",
+        "x": 470,
+        "y": 1380,
+        "wires": [
+            [
+                "d2f10abdd880eb28"
+            ]
+        ]
+    },
+    {
+        "id": "3293291add5cfb26",
+        "type": "inject",
+        "z": "2ed96c4b9f97345d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "12",
+        "payloadType": "num",
+        "x": 470,
+        "y": 1420,
+        "wires": [
+            [
+                "54409e3d8c087f88"
+            ]
+        ]
+    },
+    {
+        "id": "cf0c86f3b37a6754",
+        "type": "ui-dropdown",
+        "z": "a1bd6fdab3ee7ecb",
+        "group": "1736cf5ecdaeb9ac",
+        "name": "Proveedores-Selector",
+        "label": "Selecciona Proveedor:",
+        "tooltip": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "multiple": false,
+        "chips": true,
+        "clearable": true,
+        "options": [],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 560,
+        "y": 80,
+        "wires": [
+            [
+                "8823e8a0c5e76dc5",
+                "3259dfde27f07eab"
+            ]
+        ]
+    },
+    {
+        "id": "6655fe42b29ef656",
+        "type": "inject",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "6e26e2793e7dc826"
+            ]
+        ]
+    },
+    {
+        "id": "6e26e2793e7dc826",
+        "type": "function",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "Lista proveedores ",
+        "func": "msg.options = [\n  { label: \"ARCA\", value: \"ARCA\" },\n  { label: \"AJE\", value: \"AJE\" },\n  { label: \"TESALIA\", value: \"TESALIA\" }\n];\nmsg.payload = \"\"; // o puedes establecer un valor por defecto como \"green\"\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 80,
+        "wires": [
+            [
+                "cf0c86f3b37a6754"
+            ]
+        ]
+    },
+    {
+        "id": "4c3e5b3383ac986e",
+        "type": "ui-number-input",
+        "z": "a1bd6fdab3ee7ecb",
+        "group": "1736cf5ecdaeb9ac",
+        "name": "Valor pagado",
+        "label": "Valor pagado",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": "250",
+        "step": "0.01",
+        "tooltip": "valor que pagaste al proveedor",
+        "passthru": false,
+        "sendOnBlur": false,
+        "sendOnEnter": false,
+        "className": "",
+        "clearable": true,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 290,
+        "y": 120,
+        "wires": [
+            [
+                "e6e56d1ef87d869c",
+                "b6371ef6a8ec05c9"
+            ]
+        ]
+    },
+    {
+        "id": "e4551f096c2b5f4d",
+        "type": "ui-button",
+        "z": "a1bd6fdab3ee7ecb",
+        "group": "1736cf5ecdaeb9ac",
+        "name": "PAGADO",
+        "label": "AGREGAR PAGO",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "num",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 300,
+        "y": 180,
+        "wires": [
+            [
+                "02af014ff573032c",
+                "58bd87cbc83cc312",
+                "59570e92dd1575b6"
+            ]
+        ]
+    },
+    {
+        "id": "af6331fbe87f728f",
+        "type": "ui-table",
+        "z": "a1bd6fdab3ee7ecb",
+        "group": "1d7dc97006598cf2",
+        "name": "PROVEEDORES PAGADOS",
+        "label": "PROVEEDORES PAGADOS",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "maxrows": "5",
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "checkbox",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 520,
+        "y": 280,
+        "wires": [
+            [
+                "6115581e3e6eac96",
+                "04e35c3bd0a85d0b"
+            ]
+        ]
+    },
+    {
+        "id": "58bd87cbc83cc312",
+        "type": "function",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "Listado Proveedores Pagados",
+        "func": "// Crear el nuevo pago\nlet nuevo_pago = {\n    \"Fecha\": flow.get(\"timestamp\"),\n    \"Proveedor\": flow.get(\"proveedor\"),\n    \"Valor\": flow.get(\"costo\")\n};\n\n// Verificar si ya existe la lista, si no, crearla vacía\nlet pagos = flow.get(\"lista_pagos\") || [];\n\n// Agregar el nuevo pago\npagos.push(nuevo_pago);\n\n// Guardar la lista actualizada en el contexto de flujo\nflow.set(\"lista_pagos\", pagos);\n\n// Enviar la lista completa al ui-table\nmsg.payload = pagos;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 210,
+        "y": 260,
+        "wires": [
+            [
+                "af6331fbe87f728f"
+            ]
+        ]
+    },
+    {
+        "id": "b6371ef6a8ec05c9",
+        "type": "debug",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "debug 34",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "8823e8a0c5e76dc5",
+        "type": "debug",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "debug 35",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "02af014ff573032c",
+        "type": "debug",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "debug 36",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "e6e56d1ef87d869c",
+        "type": "change",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "costo",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 490,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3259dfde27f07eab",
+        "type": "change",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "proveedor",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 590,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "59570e92dd1575b6",
+        "type": "function",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "Fecha",
+        "func": "const fecha = new Date();\nconst anio = fecha.getFullYear();\nconst mes = ('0' +(fecha.getMonth()+1)).slice(-2); // agrega un cero al inicio y toma los dos ultimos caracteres\nconst dia = ('0' + fecha.getDate()).slice(-2);\nconst hora = ('0' + fecha.getHours()).slice(-2);\nconst minutos = ('0' + fecha.getMinutes()).slice(-2);\nconst segundos= ('0' + fecha.getSeconds()).slice(-2);\n\nlet timestamp = anio + '-' + mes + '-' + dia + ' ' + hora + ':' + minutos + ':' + segundos;\nflow.set(\"timestamp\",timestamp);\nmsg.timestamp = timestamp; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3ade46f22090a017",
+        "type": "ui-button",
+        "z": "a1bd6fdab3ee7ecb",
+        "group": "1d7dc97006598cf2",
+        "name": "BORRAR PAGO",
+        "label": "BORRAR  PAGO",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 140,
+        "y": 360,
+        "wires": [
+            [
+                "fdde035e16347f05"
+            ]
+        ]
+    },
+    {
+        "id": "6115581e3e6eac96",
+        "type": "debug",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "debug 38",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "fdde035e16347f05",
+        "type": "function",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "function 12",
+        "func": "let items_del = [];\nlet pagos = [];\nif (msg.payload == true) {\n    items_del = flow.get(\"items_del\");\n    pagos = flow.get(\"lista_pagos\");\n}\n\nfunction exist_in_List(l1,l2){\n    return  l1.Proveedor == l2.Proveedor &&\n            l1.Valor == l2.Valor;\n}\n\nfor (let item of items_del) {\n    let ocurrencias = pagos.filter(p => exist_in_List(p,item));\n    if (ocurrencias.length>1){\n        let contador = 0;\n        pagos = pagos.filter(p => {\n            if (exist_in_List(p,item)){\n                contador++;\n                return contador ==1; \n\n            }\n            return true;\n\n        });\n    \n    }\n    \n}\n// Actualizar la lista en el contexto\nflow.set(\"lista_pagos\", pagos);\n\nmsg.payload = pagos;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 360,
+        "wires": [
+            [
+                "1ad99feacac32b0a",
+                "af6331fbe87f728f"
+            ]
+        ]
+    },
+    {
+        "id": "1ad99feacac32b0a",
+        "type": "debug",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "debug 39",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "04e35c3bd0a85d0b",
+        "type": "change",
+        "z": "a1bd6fdab3ee7ecb",
+        "name": "guardar dato",
+        "rules": [
+            {
+                "t": "set",
+                "p": "items_del",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 590,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    }
+]
